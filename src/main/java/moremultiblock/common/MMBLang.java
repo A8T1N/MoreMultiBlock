@@ -7,13 +7,7 @@ import net.minecraft.Util;
 public enum MMBLang implements ILangEntry {
     RADIOACTIVE_WASTE_VAULT("gui", "radioactive_waste_vault"),
     DESCRIPTION_RADIOACTIVE_WASTE_VAULT("description", "radioactive_waste_vault"),
-    DESCRIPTION_RADIOACTIVE_WASTE_VALVE("description", "radioactive_waste_valve"),
-
-    LASER_CORE("laser_core","laser_core"),
-    DESCRIPTION_LASER_CORE_CASING("description","laser_core_casing"),
-    DESCRIPTION_LASER_CORE_PORT("description","laser_core_port"),
-    DESCRIPTION_LASER_CORE("description","laser_core")
-    ;
+    DESCRIPTION_RADIOACTIVE_WASTE_VALVE("description", "radioactive_waste_valve");
 
 
     private final String key;
