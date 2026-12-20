@@ -8,9 +8,5 @@
   "description.moremultiblock.radioactive_waste_valve": "A valve that can be placed on a Radioactive Waste Vault multiblock, allowing radioactive waste to be inserted and extracted via external piping.",
 
   "text.moremultiblock.result.radioactive_waste_vault.decay_rate": "Decay Rate",
-  "text.moremultiblock.result.radioactive_waste_vault.decay_rate.actual": "Actual Decay Rate",
-
-  "block.moremultiblock.radiation_decontamination_casing": "Radiation Decontamination Casing",
-  "block.moremultiblock.radiation_decontamination_port": "Radiation Decontamination Port",
-  "block.moremultiblock.radiation_decontamination_filter": "Radiation Decontamination Filter"
+  "text.moremultiblock.result.radioactive_waste_vault.decay_rate.actual": "Actual Decay Rate"
 }
